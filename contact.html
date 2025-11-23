@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact MindWell Clinic to schedule an appointment or inquiry about our mental health services. Find our location, phone, and specific inquiry emails.">
+    <title>Contact Us | MindWell Clinic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">MindWell</div>
+        <nav id="main-nav">
+            <button id="menu-toggle">☰</button>
+            <ul id="nav-list" class="hidden">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Our Services</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="contact.html" class="book-appointment-btn">Book an Appointment</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="contact-layout">
+            <section class="contact-info">
+                <h2 class="community-heading">Join our MindWell Community</h2>
+                <p>Be part of our community and start your journey towards mental wellness today.</p>
+
+                <div class="social-icons">
+                    <a href="#" class="social-icon facebook">f</a>
+                    <a href="#" class="social-icon linkedin">in</a>
+                    <a href="#" class="social-icon instagram">ig</a>
+                    <a href="#" class="social-icon twitter">t</a>
+                </div>
+
+                <div class="info-box location-box">
+                    <span class="info-icon">📍</span>
+                    <p>MindWell Building, 123 Peace Ave, Suite 201,<br>Metro Manila, Philippines 1771</p>
+                </div>
+
+                <div class="info-box phone-box">
+                    <span class="info-icon">📞</span>
+                    <p>Mobile: +63 917 123 4567</p>
+                </div>
+
+                <div class="info-box email-box">
+                    <span class="info-icon">✉️</span>
+                    <p>
+                        For **General Inquiries**: hello@mindwell.ph<br>
+                        For **Online Consults**: consults@mindwell.ph<br>
+                        For **Partnerships**: partnerships@mindwell.ph
+                    </p>
+                </div>
+            </section>
+
+            <section class="contact-form-section">
+                <h2 class="form-heading">Send us a message.</h2>
+                <p class="form-intro">Take the first step towards mental wellness.</p>
+                
+                <form id="appointment-form">
+                    <div class="form-row">
+                        <input type="text" id="name" name="first_name" placeholder="First Name" required>
+                        <input type="text" id="last_name" name="last_name" placeholder="Last Name" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="email" id="email" name="email" placeholder="Email" required>
+                        <input type="tel" id="contact_number" name="contact_number" placeholder="Contact Number (Optional)">
+                    </div>
+
+                    <input type="text" id="company" name="company" placeholder="Company/School/Organization (Optional)">
+                    
+                    <select id="help_with" name="help_with">
+                        <option value="" disabled selected>What can we help you with?*</option>
+                        <option value="individual">Individual Therapy</option>
+                        <option value="psychiatry">Psychiatry/Medication</option>
+                        <option value="group">Group/Workshop Inquiry</option>
+                        <option value="general">General Inquiry</option>
+                    </select>
+
+                    <select id="heard_about" name="heard_about">
+                        <option value="" disabled selected>How did you hear about MindWell?*</option>
+                        <option value="social">Social Media</option>
+                        <option value="referral">Client Referral</option>
+                        <option value="search">Online Search</option>
+                        <option value="event">Event/Workshop</option>
+                    </select>
+                    
+                    <textarea id="reason" name="message" rows="5" placeholder="Message*" required></textarea>
+                    <div class="error-message" id="form-error-summary"></div>
+                    
+                    <button type="submit" class="submit-btn">SUBMIT</button>
+                </form>
+
+                <p class="crisis-note">
+                    If you or another person is in **crisis**, please proceed to the nearest emergency room or call any of these hotlines (e.g., National Center for Mental Health: 0917-123-4567).
+                </p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 MindWell Clinic. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
